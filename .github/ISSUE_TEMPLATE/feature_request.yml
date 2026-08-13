@@ -1,0 +1,28 @@
+name: Feature or balance proposal
+description: Suggest an improvement with a clear player benefit
+title: "[Proposal]: "
+labels: [enhancement]
+body:
+  - type: textarea
+    id: need
+    attributes:
+      label: Player need
+      description: What player problem or opportunity does this address?
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed change
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Evidence or test idea
+      description: Describe observations, a prototype or how the idea could be evaluated.
+  - type: textarea
+    id: risks
+    attributes:
+      label: Trade-offs
+      description: Consider touch play, performance, saves, accessibility and balance.

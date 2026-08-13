@@ -1,0 +1,26 @@
+{
+  "name": "neon-vanguard-ultrawave",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A touch-first neon arcade shooter built for phones, tablets and browsers.",
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 0.0.0.0",
+    "build": "vite build",
+    "preview": "vite preview --host 0.0.0.0",
+    "test": "node tests/verification.mjs",
+    "verify": "npm run test && npm run build && node scripts/verify-built.mjs"
+  },
+  "engines": {
+    "node": ">=20.19.0"
+  },
+  "dependencies": {
+    "react": "19.2.8",
+    "react-dom": "19.2.8"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "6.0.5",
+    "esbuild": "0.28.2",
+    "vite": "8.2.1"
+  }
+}
