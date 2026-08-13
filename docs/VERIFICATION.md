@@ -27,6 +27,24 @@ Before release, the production artifact should be served—not merely the develo
 - portrait and landscape resize;
 - preserved progress after reload when browser storage is available.
 
+### Public preview receipt — 2026-08-13
+
+The production artifact deployed by GitHub Pages was exercised at
+`https://dean00dev.github.io/NeonVanguard/` in Chrome automation:
+
+- page title, React root and full-viewport Canvas mounted;
+- a run started from the title screen and accepted pointer drag movement;
+- pause/resume worked through both its touch control and the `P` key;
+- Drydock opened, displayed four weapon choices and its upgrade controls, and closed;
+- mute toggled and remained selected after a reload through the runtime's safe storage mirror;
+- arrow-key and Space input were accepted during play;
+- reload remounted the Canvas at the current viewport dimensions;
+- no game-origin console warnings or errors were recorded.
+
+The isolated automation environment did not expose browser `localStorage`, so
+durable persistence across a fresh browser session remains covered by the
+automated storage contract and should also be confirmed on a physical device.
+
 ## Evidence boundary
 
 The automated engine exercises a compact combat contract; it is not a formal proof of all source lines. Browser automation cannot establish subjective fun, physical-device frame rate, speaker behaviour, accessibility equivalence or final balance.
