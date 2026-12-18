@@ -14,6 +14,10 @@ concurrency:
 
 jobs:
   build:
+    # configure-pages reads the Pages site settings through the API.
+    permissions:
+      contents: read
+      pages: read
     runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:
